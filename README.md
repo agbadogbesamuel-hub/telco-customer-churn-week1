@@ -25,7 +25,6 @@ As a Junior Data Analyst at AnalystLab Africa Consulting, the objective was to i
 ├── Business_Analytics_Report.pdf   # Full business report (understanding, analysis, insights, recommendations)
 ├── Dataset_Inspection_Report.pdf   # Detailed technical data inspection report
 ├── Business_Presentation.pdf       # Executive summary slide deck
-├── images/                          # Exported chart images used in the report and deck
 └── README.md
 ```
 
