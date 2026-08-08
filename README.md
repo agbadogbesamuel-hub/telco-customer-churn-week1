@@ -22,9 +22,9 @@ As a Junior Data Analyst at AnalystLab Africa Consulting, the objective was to i
 
 ```
 ├── Customer_Churn_Analysis.ipynb    # Full analysis notebook (Python: pandas, matplotlib, seaborn)
-├── Business_Analytics_Report.docx   # Full business report (understanding, analysis, insights, recommendations)
-├── Dataset_Inspection_Report.docx   # Detailed technical data inspection report
-├── Business_Presentation.pptx       # Executive summary slide deck
+├── Business_Analytics_Report.pdf   # Full business report (understanding, analysis, insights, recommendations)
+├── Dataset_Inspection_Report.pdf   # Detailed technical data inspection report
+├── Business_Presentation.pdf       # Executive summary slide deck
 ├── images/                          # Exported chart images used in the report and deck
 └── README.md
 ```
@@ -79,10 +79,5 @@ Download the dataset from [Kaggle](https://www.kaggle.com/datasets/blastchar/tel
 
 ## 👤 Author
 
-Data Analytics Intern, AnalystLab Africa Consulting
+Josfrid AGBADOGBE, Data Analytics Intern, AnalystLab Africa Consulting
 *Week 1 — Business Analytics Case Study*
-
----
-
-*This project was completed as part of the AnalystLab Africa Data Analytics Internship Program.*
-#AnalystLabAfrica
