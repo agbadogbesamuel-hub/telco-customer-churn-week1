@@ -24,7 +24,7 @@ As a Junior Data Analyst at AnalystLab Africa Consulting, the objective was to i
 ├── Customer_Churn_Analysis.ipynb    # Full analysis notebook (Python: pandas, matplotlib, seaborn)
 ├── Business_Analytics_Report.pdf   # Full business report (understanding, analysis, insights, recommendations)
 ├── Dataset_Inspection_Report.pdf   # Detailed technical data inspection report
-├── Business_Presentation.pdf       # Executive summary slide deck
+├── Presentation_Business.pdf       # Executive summary slide deck
 └── README.md
 ```
 
@@ -58,7 +58,7 @@ As a Junior Data Analyst at AnalystLab Africa Consulting, the objective was to i
 5. Build an early-warning churn risk score.
 6. Introduce a tenure-based loyalty program.
 
-Full details, charts, and interpretation are available in `Business_Analytics_Report.docx` and `Business_Presentation.pptx`.
+Full details, charts, and interpretation are available in `Business_Analytics_Report.pdf` and `Presentation_Business.pdf`.
 
 ## 🛠️ Tools & Libraries
 
